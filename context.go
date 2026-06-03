@@ -4,7 +4,7 @@
 // This module owns the wire/data model: provider specs, request fields that are
 // not tied to one runtime, and structured context blocks. Runtime-specific
 // materialization, diffing, event recording, and evidence integration belong in
-// the host runtime, for example fluxplane-core/core/context.
+// the host runtime, for example fluxplane-core/runtime/context.
 package context
 
 import (
